@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop registartion Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Workshop registartion Form</h2>
+    <form id="Workshop registration form" onsubmit="return validateForm()">
+        <label for="name">Name</label>
+        <input type="text" id="name" required><br><br>
+        <label for="email">Email</label>
+        <input type="email id" id="email" required><br><br>
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" required pattern="[0-9]{10}"><br><br>
+        <label for="Event">Select Event</label>
+        <select id="workshop" required><br><br>
+            <option value="">---select---</option>
+            <option value="web development">web development</option>
+            <option value="react.js">react.js</option>
+            <option value="node.js">node.js</option>
+            </select>
+        <br><br>
+        <button type="submit">register</button>
+    </form>
+</body>
+
+</html>
